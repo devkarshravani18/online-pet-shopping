@@ -26,47 +26,65 @@ payment
 
 ### US-1: Customer Registration
 -**Given:** the customer is on the registration page.
+
 -**When:** valid details are entered.
+
 -**Then:** the system should create a new customer account.
 
 ### US-2: Customer Login
 -**Given:** the customer has a registered account.
+
 -**When:** correct login credentials are entered.
+
 -**Then:** the customer should be logged in successfully.
 
 ### US-3: View Products
 -**Given:** the customer is logged in.
+
 -**When:** the products page is opened.
+
 -**Then:** a list of available pet products should be displayed.
 
 ### US-4: Search Products
 -**Given:** the customer is on the products page.
+
 -**When:** the customer searches for a product.
+
 -**Then:** matching pet products should be displayed.
 
 ### US-5: Add to Cart
 -**Given:** the customer has selected a product.
+
 -**When:** the customer clicks on Add to Cart.
+
 -**Then:** the selected product should be added to the shopping cart.
 
 ### US-6: Place Order
 -**Given:** the customer has products in the cart.
+
 -**When:** the customer enters delivery details and confirms the order.
+
 -**Then:** the order should be placed successfully.
 
 ### US-7: Manage Products
 -**Given:** the admin is logged in.
+
 -**When:** product details are submitted.
+
 -**Then:** the product should be added or updated in the system.
 
 ### US-8: Manage Orders
 -**Given:** customers have placed orders.
+
 -**When:** the admin updates the order status.
+
 -**Then:** the updated order status should be displayed.
 
 ### US-9: Track Orders
 -**Given:** the customer has placed an order.
+
 -**When:** the customer opens the order tracking page.
+
 -**Then:** the current delivery status should be displayed.
 
 ## 4. Definition of Ready (DoR)
