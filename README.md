@@ -89,16 +89,25 @@ payment
 
 ## 4. Definition of Ready (DoR)
 -Clear description is available.
+
 -Acceptance criteria are defined.
+
 -Business value is confirmed.
+
 -Dependencies are identified.
+
 -Estimated by the team.
 
 ## 5. Definition of Done (DoD)
 
 -Code is completed and reviewed.
+
 -Acceptance criteria are satisfied.
+
 -Unit testing is completed.
+
 -No critical bugs remain.
+
 -Documentation is updated.
+
 -Feature is deployed to the test environment.
