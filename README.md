@@ -11,15 +11,15 @@ payment
 
 ## User Story 
 |ID| User |
-|US-1:| As a customer, I want to register on the system so that I can purchase pet products. |
-|US-2:| As a customer, I want to log in securely so that my personal information remains protected. |
-|US-3: |As a customer, I want to view available pet products so that I can choose products for my pets. |
-|US-4:|As a customer, I want to search and filter pet products so that I can easily find the products I need. |
-|US-5:|As a customer, I want to add pet products to my shopping cart so that I can purchase multiple products together. |
-|US-6:| As a customer, I want to place an order so that my selected pet products can be delivered to my address. |
-|US-7:|As an admin, I want to add, update and delete pet products so that the product catalogue remains updated. |
-|US-8:|As an admin, I want to manage customer orders so that orders can be processed properly. |
-|US-9:| As a customer, I want to track my orders so that I can know the delivery status. |
+|US-1| As a customer, I want to register on the system so that I can purchase pet products. |
+|US-2| As a customer, I want to log in securely so that my personal information remains protected. |
+|US-3|As a customer, I want to view available pet products so that I can choose products for my pets. |
+|US-4|As a customer, I want to search and filter pet products so that I can easily find the products I need. |
+|US-5|As a customer, I want to add pet products to my shopping cart so that I can purchase multiple products together. |
+|US-6| As a customer, I want to place an order so that my selected pet products can be delivered to my address. |
+|US-7|As an admin, I want to add, update and delete pet products so that the product catalogue remains updated. |
+|US-8|As an admin, I want to manage customer orders so that orders can be processed properly. |
+|US-9| As a customer, I want to track my orders so that I can know the delivery status. |
 
 ## 3. Acceptance Criteria (Given–When–Then)
 US-1: Customer Registration
