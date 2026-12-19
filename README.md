@@ -11,6 +11,7 @@ payment
 
 ## User Story 
 |ID| User |
+|-|-|
 |US-1| As a customer, I want to register on the system so that I can purchase pet products. |
 |US-2| As a customer, I want to log in securely so that my personal information remains protected. |
 |US-3|As a customer, I want to view available pet products so that I can choose products for my pets. |
